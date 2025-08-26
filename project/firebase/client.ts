@@ -13,7 +13,7 @@ import { getAnalytics } from "firebase/analytics";
 const firebaseConfig = {
   apiKey: "AIzaSyA2dBGz1xFcP2rJx2YuWC6R2MF9SKNx6WI",
   authDomain: "gidiprep-1a1e2.firebaseapp.com",
-  projectId: "gidiprep-1a1e2",
+  projectId: "gidiprep-1a1e2", 
   storageBucket: "gidiprep-1a1e2.firebasestorage.app",
   messagingSenderId: "170064562701",
   appId: "1:170064562701:web:9706690ce7d6026f56a344",
